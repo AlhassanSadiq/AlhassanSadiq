@@ -43,35 +43,7 @@ I enjoy turning ideas into production-ready products — from architecture and A
 
 ---
 
-## 🚀 Selected Work
 
-### HasrinPay
-Multi-tenant SaaS platform for digital services and payments.
-
-`Laravel` `Next.js` `PostgreSQL` `Flutter`
-
----
-
-### Wabio
-A platform that helps businesses create online storefronts and receive orders through messaging platforms.
-
-`Next.js` `Laravel` `Flutter` `PostgreSQL`
-
----
-
-### KTRUCK
-Logistics and GPS tracking ecosystem with mobile applications, real-time tracking and payment infrastructure.
-
-`Flutter` `Laravel` `Next.js` `Redis` `Traccar`
-
----
-
-### Afrister
-Social platform featuring short-form video, live streaming, creator monetization and social interactions.
-
-`Flutter` `Laravel` `Backblaze B2`
-
----
 
 ## 📊 GitHub
 
