@@ -43,15 +43,6 @@ I enjoy turning ideas into production-ready products — from architecture and A
 
 ---
 
-
-
-## 📊 GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlhassanSadiq&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AlhassanSadiq&layout=compact&hide_border=true&theme=transparent)
----
-
 ## 🤝 Let's Connect
 
 I'm open to collaborating on interesting products, engineering challenges and technology initiatives.
