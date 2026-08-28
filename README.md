@@ -1,4 +1,4 @@
-# Hassan Abubakar 👋
+# Hassan Abubakar 
 
 ### Software Engineer • Web, Mobile & SaaS Products
 
