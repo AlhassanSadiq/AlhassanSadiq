@@ -1,58 +1,28 @@
-# Hassan Abubakar 
+# Alhassan Abubakar Sadiq
 
-### Software Engineer • Web, Mobile & SaaS Products
+**Software Engineer · Web, Mobile & Backend Systems**
 
-I’m a software engineer from Nigeria focused on building practical digital products across **web, mobile, backend systems, SaaS platforms, and payment infrastructure**.
+I’m a software engineer based in Nigeria, building web applications, mobile apps, and the backend systems that connect them. My work spans SaaS products, REST APIs, and payment integrations.
 
-I enjoy turning ideas into production-ready products — from architecture and APIs to mobile apps and deployment.
+I focus on clear architecture, maintainable code, and practical solutions to real user needs.
 
----
+### Core technologies
 
-## 🧑‍💻 What I Build
+| Area | Technologies |
+| --- | --- |
+| Backend | PHP, Laravel, Node.js, Python |
+| Web | TypeScript, JavaScript, React, Next.js |
+| Mobile | Flutter, Dart |
+| Data & infrastructure | MySQL, PostgreSQL, Redis, Docker, Linux, Nginx |
 
-- 📱 Cross-platform mobile applications
-- 🌐 Modern web applications
-- ⚙️ Backend systems & REST APIs
-- 💳 Payment & fintech integrations
-- ☁️ SaaS platforms
-- 🚀 Production deployment & infrastructure
+### Selected public projects
 
----
+- **[Laravel Event Management System](https://github.com/AlhassanSadiq/Laravel-Event-Management-System)** — Event registration and ticketing with Paystack payments, QR tickets, attendee management, and check-in tools.
+- **[Smart Queue Management System](https://github.com/AlhassanSadiq/Smart-Queue-Management-System)** — A Laravel university MVP for digital tickets, queue tracking, and administrative service workflows.
+- **[SkyJourney Travels](https://github.com/AlhassanSadiq/skyjourney-travels)** — A travel agency website built with Next.js and TypeScript, featuring destination pages, tour packages, and responsive layouts.
 
-## 🛠 Tech Stack
+### Connect
 
-**Mobile**
+I’m interested in collaborating on useful software, backend systems, and web and mobile products.
 
-`Flutter` `Dart` `Android` `Kotlin`
-
-**Frontend**
-
-`Next.js` `React` `TypeScript` `JavaScript`
-
-**Backend**
-
-`Laravel` `PHP` `Node.js` `Python`
-
-**Database & Infrastructure**
-
-`MySQL` `PostgreSQL` `Redis` `Firebase` `Nginx` `Linux`
-
-**Cloud & Tools**
-
-`Git` `GitHub` `Vercel` `Azure` `Docker`
-
----
-
-## 🤝 Let's Connect
-
-I'm open to collaborating on interesting products, engineering challenges and technology initiatives.
-
-🌍 [Website](https://alhassan.website)
-
-💼 LinkedIn: `/in/alhassan-abubakar-sadiq`
-
-📸 Instagram: `@officialalhassansadiq`
-
----
-
-> Building useful technology, one product at a time.
+[Portfolio](https://alhassan.website) · [LinkedIn](https://www.linkedin.com/in/alhassan-abubakar-sadiq/)
